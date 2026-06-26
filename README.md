@@ -1,5 +1,76 @@
 # AI Project OS
 
+Working name: AI Project OS. The name may change later.
+
+## 一句话说明
+
+这是一个给“不懂代码但想用 AI 做项目”的人用的 Codex skill。
+
+它不是帮你直接一句话写完代码，而是让 AI 先像一个小项目团队一样，帮你把想法聊清楚、查资料、写需求、拆任务、做设计、写代码、测试、验收、记录变化，然后再进入下一轮优化。
+
+## 它解决什么问题
+
+很多人用 AI 写项目时会遇到这些情况：
+
+- 你只是随口说了一个想法，AI 就开始写代码。
+- 聊了几轮以后，AI 忘了最开始的目标。
+- 需求越改越乱，没有一个地方记录。
+- AI 自己加功能、改风格、重构一大片。
+- 你不会代码，不知道它到底做对了没有。
+- 出问题以后，不知道是谁改的、改了哪里、为什么改。
+- 换一个新对话，项目上下文又丢了。
+
+这个 skill 想解决的就是这些问题。
+
+## 它怎么帮你
+
+你可以把它理解成一个“AI 项目管家”。
+
+当你说“我想做一个产品”时，它不会马上写代码，而是会先帮你做这些事：
+
+```text
+先把想法问清楚
+→ 帮你扩展和补全需求
+→ 需要时去外部研究
+→ 写成总需求文档
+→ 拆成产品、设计、开发、测试等角色任务
+→ 每个角色做事前先读文档
+→ 做完以后自测和记录
+→ 给你一份不会代码也能看懂的验收清单
+→ 再进入下一轮优化
+```
+
+## 一个简单例子
+
+你可以这样对 AI 说：
+
+```text
+Use ai-project-os.
+我想做一个给小红书创作者用的选题和内容规划工具。
+我不会代码，你先不要写代码。
+先帮我把需求问清楚，做外部研究，然后整理成项目总需求文档和第一版 MVP 计划。
+```
+
+AI 应该先进入“需求挖掘 loop”，而不是直接进入开发。
+
+## 它适合谁
+
+适合这些人：
+
+- 不会代码，但想用 AI 做网站、工具、App 或 MVP。
+- 有想法，但不知道怎么写需求。
+- 经常觉得 AI 写着写着就跑偏。
+- 需要让 AI 像产品经理、设计师、工程师、测试一样分工。
+- 希望每次修改都有记录，项目可以长期维护。
+
+## 现在它是什么状态
+
+这是一个已经封装好的 Codex skill 草案版本，当前版本是 `v0.1`。
+
+它已经通过了本地 skill 结构验证，可以作为一个技能包继续测试和迭代。后续最好拿一个真实项目从头跑一遍，再根据实际问题继续优化。
+
+## Professional Overview
+
 AI Project OS is a Codex skill package for non-coders and product owners who want to build software with AI agents without letting the project drift, bloat, or lose context.
 
 It turns vague product ideas into a structured AI-assisted project workflow:
@@ -33,30 +104,6 @@ Master Skill
 ```
 
 It is designed for users who may not write code themselves but still need to control product direction, scope, quality, cost, and delivery.
-
-## Why It Exists
-
-Vibe coding is powerful, but it often fails in predictable ways:
-
-- The AI starts coding before understanding the real requirement.
-- Context disappears between conversations.
-- Requirements change but documents do not.
-- The AI overbuilds, redesigns, or refactors unrelated areas.
-- The user cannot judge whether the result is actually correct.
-- There is no clear record of what changed, why, or what to do next.
-- Multiple AI agents act without shared project memory.
-
-AI Project OS addresses these problems by making documents, roles, loops, and acceptance checks the center of the workflow.
-
-## Who It Is For
-
-Use this skill if you are:
-
-- A non-technical founder building an MVP with AI.
-- A product owner using Codex, Cursor, Claude Code, Kiro, or similar AI coding tools.
-- A designer or operator who needs AI to build but wants stronger process control.
-- A solo builder who wants to avoid messy, untraceable AI-generated code changes.
-- Someone turning repeated AI project management habits into a reusable skill.
 
 ## Core Principles
 
