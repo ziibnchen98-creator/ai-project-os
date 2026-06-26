@@ -1,9 +1,9 @@
 ---
-name: ai-project-os
+name: loop-project
 description: Use when a non-coder or product owner wants to turn a vague product/app/website/tool idea into a controlled AI-assisted project workflow; when vibe coding is becoming messy; when requirements, research, design, implementation, QA, cost estimation, change logs, or multi-agent role coordination need to be organized before or during coding; when the user asks for a skill package, multi-loop engineering, AI project company workflow, spec-driven development, project documentation, or safer agentic coding guardrails.
 ---
 
-# AI Project OS
+# Loop Project
 
 ## Overview
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "AI Project OS"
-  short_description: "Non-coder AI project workflow with multi-loop engineering."
-  default_prompt: "Use AI Project OS to turn my idea into a documented, researched, validated project workflow before coding."

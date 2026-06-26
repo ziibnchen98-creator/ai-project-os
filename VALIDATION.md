@@ -1,15 +1,15 @@
-# AI Project OS Skill Packaging Validation
+# Loop Project Skill Packaging Validation
 
 ## Status
 
 Result: pass
 
-The `ai-project-os` skill package has been created and validated as a Codex-compatible skill folder.
+The `loop-project` skill package has been created and validated as a Codex-compatible skill folder.
 
 ## Created Package
 
 ```text
-ai-project-os/
+loop-project/
   SKILL.md
   agents/openai.yaml
   references/

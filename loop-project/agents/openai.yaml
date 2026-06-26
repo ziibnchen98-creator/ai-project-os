@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop Project"
+  short_description: "Non-coder AI project workflow with multi-loop engineering."
+  default_prompt: "Use Loop Project to turn my idea into a documented, researched, validated project workflow before coding."

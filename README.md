@@ -1,6 +1,4 @@
-# AI Project OS
-
-Working name: AI Project OS. The name may change later.
+# Loop Project
 
 ## 一句话说明
 
@@ -24,7 +22,7 @@ Working name: AI Project OS. The name may change later.
 
 ## 它怎么帮你
 
-你可以把它理解成一个“AI 项目管家”。
+你可以把 Loop Project 理解成一个“AI 项目管家”。
 
 当你说“我想做一个产品”时，它不会马上写代码，而是会先帮你做这些事：
 
@@ -45,7 +43,7 @@ Working name: AI Project OS. The name may change later.
 你可以这样对 AI 说：
 
 ```text
-Use ai-project-os.
+Use loop-project.
 我想做一个给小红书创作者用的选题和内容规划工具。
 我不会代码，你先不要写代码。
 先帮我把需求问清楚，做外部研究，然后整理成项目总需求文档和第一版 MVP 计划。
@@ -71,7 +69,7 @@ AI 应该先进入“需求挖掘 loop”，而不是直接进入开发。
 
 ## Professional Overview
 
-AI Project OS is a Codex skill package for non-coders and product owners who want to build software with AI agents without letting the project drift, bloat, or lose context.
+Loop Project is a Codex skill package for non-coders and product owners who want to build software with AI agents without letting the project drift, bloat, or lose context.
 
 It turns vague product ideas into a structured AI-assisted project workflow:
 
@@ -91,7 +89,7 @@ The core idea is simple: do not treat AI coding as one prompt followed by one co
 
 ## What This Is
 
-AI Project OS is a master orchestration skill. It does not try to put every possible workflow into one giant prompt. Instead, it coordinates multiple Loop Engineering workflows and loads the smallest relevant reference for the current project stage.
+Loop Project is a master orchestration skill. It does not try to put every possible workflow into one giant prompt. Instead, it coordinates multiple Loop Engineering workflows and loads the smallest relevant reference for the current project stage.
 
 ```text
 Master Skill
@@ -169,7 +167,7 @@ Turns a vague idea into:
 - Acceptance criteria
 - Open questions
 
-File: `ai-project-os/references/requirement-loop.md`
+File: `loop-project/references/requirement-loop.md`
 
 ### 2. Research Loop
 
@@ -185,7 +183,7 @@ Use it for:
 - Design references
 - Platform rules and policy checks
 
-File: `ai-project-os/references/research-loop.md`
+File: `loop-project/references/research-loop.md`
 
 ### 3. Design Loop
 
@@ -202,7 +200,7 @@ It records:
 - Do-not-change constraints
 - Design acceptance criteria
 
-File: `ai-project-os/references/design-loop.md`
+File: `loop-project/references/design-loop.md`
 
 ### 4. Implementation Loop
 
@@ -218,7 +216,7 @@ Before coding, the agent must state:
 - Explicit non-goals
 - Verification plan
 
-File: `ai-project-os/references/implementation-loop.md`
+File: `loop-project/references/implementation-loop.md`
 
 ### 5. QA And Non-Coder Acceptance Loop
 
@@ -232,7 +230,7 @@ It produces:
 - Failure signs
 - Manual acceptance instructions
 
-File: `ai-project-os/references/qa-loop.md`
+File: `loop-project/references/qa-loop.md`
 
 ### 6. Change Log And Retrospective Loop
 
@@ -249,7 +247,7 @@ It records:
 - Known risks
 - Next step
 
-File: `ai-project-os/references/change-log-loop.md`
+File: `loop-project/references/change-log-loop.md`
 
 ### 7. Cost, Time, And Risk Loop
 
@@ -265,13 +263,13 @@ It estimates:
 - Unknowns
 - Suggested scope cuts
 
-File: `ai-project-os/references/cost-risk-loop.md`
+File: `loop-project/references/cost-risk-loop.md`
 
 ### 8. Role System
 
 Defines the responsibilities, inputs, outputs, and boundaries of each AI role.
 
-File: `ai-project-os/references/role-system.md`
+File: `loop-project/references/role-system.md`
 
 ### 9. Document System
 
@@ -295,7 +293,7 @@ project/
   handoff/
 ```
 
-File: `ai-project-os/references/document-system.md`
+File: `loop-project/references/document-system.md`
 
 ### 10. Method Foundations
 
@@ -308,14 +306,14 @@ Explains the research basis behind the skill:
 - Decision records
 - Estimation uncertainty
 
-File: `ai-project-os/references/method-foundations.md`
+File: `loop-project/references/method-foundations.md`
 
 ## Repository Structure
 
 ```text
 .
 ├── README.md
-├── ai-project-os/
+├── loop-project/
 │   ├── SKILL.md
 │   ├── agents/
 │   │   └── openai.yaml
@@ -340,8 +338,8 @@ File: `ai-project-os/references/method-foundations.md`
 Clone this repository, then copy the skill folder into your Codex skills directory:
 
 ```bash
-git clone https://github.com/<your-account>/ai-project-os.git
-cp -R ai-project-os/ai-project-os ~/.codex/skills/
+git clone https://github.com/<your-account>/loop-project.git
+cp -R loop-project/loop-project ~/.codex/skills/
 ```
 
 Restart Codex if needed so the skill list refreshes.
@@ -351,7 +349,7 @@ Restart Codex if needed so the skill list refreshes.
 Ask Codex:
 
 ```text
-Use the ai-project-os skill.
+Use the loop-project skill.
 I have an idea for a product, but I do not code.
 Do not start coding yet.
 First run the requirement discovery loop and help me create the project brief, product requirements, MVP scope, non-goals, and acceptance criteria.
@@ -360,14 +358,14 @@ First run the requirement discovery loop and help me create the project brief, p
 For an existing project:
 
 ```text
-Use ai-project-os to organize this project.
+Use loop-project to organize this project.
 First inspect the current project state, create or update the document system, then tell me which loop we should enter next.
 ```
 
 For implementation:
 
 ```text
-Use ai-project-os implementation loop.
+Use loop-project implementation loop.
 Read the latest project brief, product requirements, design requirements, and acceptance checklist before changing code.
 Make the smallest safe change, verify it, and update the change log.
 ```
@@ -375,7 +373,7 @@ Make the smallest safe change, verify it, and update the change log.
 For QA:
 
 ```text
-Use ai-project-os QA loop.
+Use loop-project QA loop.
 I do not know if this feature is done.
 Give me non-coder acceptance steps and identify pass/fail results.
 ```
@@ -386,7 +384,7 @@ Give me non-coder acceptance steps and identify pass/fail results.
 User:
 I want to build a small web app that helps creators plan Xiaohongshu posts.
 
-AI Project OS:
+Loop Project:
 1. Routes to requirement discovery loop.
 2. Asks product-manager-style questions.
 3. Drafts project brief and MVP scope.
@@ -459,7 +457,7 @@ See `VALIDATION.md` for the packaging validation notes.
 
 ## Research Basis
 
-AI Project OS is inspired by and aligned with several broader software and AI-agent patterns:
+Loop Project is inspired by and aligned with several broader software and AI-agent patterns:
 
 - Kiro-style spec-driven development: requirements, design, and task documents before implementation.
 - MetaGPT-style multi-agent software company: specialized roles, SOPs, and intermediate artifacts.
