@@ -4,7 +4,7 @@
 
 Result: pass
 
-The `loop-project` skill package has been created and validated as a Codex-compatible skill folder.
+The `loop-project` repository contains an agent-agnostic project workflow plus a Codex-compatible skill implementation. The included skill folder has been validated as a Codex-compatible package.
 
 ## Created Package
 
@@ -72,6 +72,7 @@ This matches the intended workflow.
 - It has passed structural validation and local smoke testing.
 - It has not yet been forward-tested by independent sub-agents on a real project.
 - It is not yet installed globally into `~/.codex/skills`.
+- Non-Codex agent integrations have not yet been packaged separately; they can adapt the same workflow documents.
 
 ## Recommended Next Step
 

@@ -2,7 +2,7 @@
 
 ## 一句话说明
 
-这是一个给“不懂代码但想用 AI 做项目”的人用的 Codex skill。
+这是一个给“不懂代码但想用 AI agent 做项目”的人用的项目工作流。
 
 它不是帮你直接一句话写完代码，而是让 AI 先像一个小项目团队一样，帮你把想法聊清楚、查资料、写需求、拆任务、做设计、写代码、测试、验收、记录变化，然后再进入下一轮优化。
 
@@ -18,7 +18,7 @@
 - 出问题以后，不知道是谁改的、改了哪里、为什么改。
 - 换一个新对话，项目上下文又丢了。
 
-这个 skill 想解决的就是这些问题。
+这个工作流想解决的就是这些问题。
 
 ## 它怎么帮你
 
@@ -63,13 +63,15 @@ AI 应该先进入“需求挖掘 loop”，而不是直接进入开发。
 
 ## 现在它是什么状态
 
-这是一个已经封装好的 Codex skill 草案版本，当前版本是 `v0.1`。
+这是一个已经封装好的 agent 工作流草案版本，当前版本是 `v0.1`。
 
-它已经通过了本地 skill 结构验证，可以作为一个技能包继续测试和迭代。后续最好拿一个真实项目从头跑一遍，再根据实际问题继续优化。
+当前仓库里先提供了一个 Codex-compatible 的 skill 实现，所以可以直接作为 Codex 技能包测试。它的思想不绑定 Codex，也可以改写给 Claude Code、Cursor、Kiro、Windsurf 或其他 AI agent 使用。
 
 ## Professional Overview
 
-Loop Project is a Codex skill package for non-coders and product owners who want to build software with AI agents without letting the project drift, bloat, or lose context.
+Loop Project is an AI-agent project workflow for non-coders and product owners who want to build software with AI agents without letting the project drift, bloat, or lose context.
+
+This repository currently includes a Codex-compatible skill implementation, but the method is agent-agnostic. It can be adapted to Claude Code, Cursor, Kiro, Windsurf, custom multi-agent systems, or any coding agent that can follow project documents and workflow rules.
 
 It turns vague product ideas into a structured AI-assisted project workflow:
 
@@ -331,9 +333,31 @@ File: `loop-project/references/method-foundations.md`
 └── VALIDATION.md
 ```
 
-## How To Use
+## How To Use With Any Agent
 
-### Use From A Local Checkout
+Loop Project is not limited to Codex. For any AI coding agent, give it the Loop Project documents and ask it to follow the same rules:
+
+```text
+Use Loop Project.
+Do not start coding immediately.
+First identify the current loop: requirement, research, design, implementation, QA, change log, or cost/risk.
+Read or create the project documents.
+Ask questions if the requirement is unclear.
+Use external tools when facts need verification.
+Make only scoped changes.
+Verify the result.
+Update the change log and next-step state.
+```
+
+The important part is not the tool name. The important part is that the agent follows the loop:
+
+```text
+Read → Clarify → Research → Plan → Act → Verify → Record → Reflect → Next
+```
+
+## Codex-Compatible Skill Usage
+
+The included `loop-project/` folder is packaged as a Codex-compatible skill.
 
 Clone this repository, then copy the skill folder into your Codex skills directory:
 
@@ -344,9 +368,9 @@ cp -R loop-project/loop-project ~/.codex/skills/
 
 Restart Codex if needed so the skill list refreshes.
 
-### Use In A Project
+## Example Prompts
 
-Ask Codex:
+For a new idea:
 
 ```text
 Use the loop-project skill.
